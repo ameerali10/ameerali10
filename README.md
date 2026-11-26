@@ -1,5 +1,5 @@
 # 💫 About Me:
-### Hi there, I'm Ameer Ali 👋
+### Hi there, I'm Ameer Ali
 
 I am a **Final Year BS Cyber Security Student** at **Mehran University of Engineering and Technology (MUET)** with prior industry experience from completing a **Cyber Security Internship at the State Bank of Pakistan**, driven by a passion for securing critical digital infrastructures.
 
