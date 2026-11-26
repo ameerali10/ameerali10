@@ -3,13 +3,12 @@
 
 I am a **Final Year BS Cyber Security Student** at **Mehran University of Engineering and Technology (MUET)** with prior industry experience from completing a **Cyber Security Internship at the State Bank of Pakistan**, driven by a passion for securing critical digital infrastructures.
 
-=> 🏦 **Experience:** Cyber Security Intern at **State Bank of Pakistan (SBP)**
-=> 🎓 **Education:** BS in Cyber Security — Mehran University of Engineering & Technology (MUET)
-=> 🛡️ **Interests & Focus Areas:** Ethical Hacking, Penetration Testing, Web Application Security & Cloud Security
-=> 📜 **Certifications:** Advanced Python (NAVTTC), Web Hacking, Cloud Computing (PITP MUET)
-=> 🏆 **Competitions:** CTF Hackathons (Ignite, Cyber Nexus), CS50 Puzzle Challenge
-=> 🎯 **Goal:** Building a career in cybersecurity and pursuing a Master's degree to contribute toward securing digital infrastructures
-
+- 🏦 **Experience:** Former Cyber Security Intern at **State Bank of Pakistan (SBP)**
+- 🎓 **Education:** BS in Cyber Security — Mehran University of Engineering & Technology (MUET)
+- 🛡️ **Interests & Focus Areas:** Ethical Hacking, Penetration Testing, Web Application Security & Cloud Security
+- 📜 **Certifications:** Advanced Python (NAVTTC), Web Hacking, Cloud Computing (PITP MUET)
+- 🏆 **Competitions:** CTF Hackathons (Ignite, Cyber Nexus), CS50 Puzzle Challenge
+- 🎯 **Goal:** Building a career in cybersecurity and pursuing a Master's degree to contribute toward securing digital infrastructures
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ameerali10) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ameeralijaffri110@gmail.com) 
