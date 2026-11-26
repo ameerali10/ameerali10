@@ -1,14 +1,14 @@
 # 💫 About Me:
-Hi there, I'm **Ameer Ali** 👋
+### Hi there, I'm Ameer Ali 👋
 
-I am a **Final Year Cyber Security Student** at **Mehran University of Engineering and Technology (MUET)** and a **Cyber Security Intern at the State Bank of Pakistan**, driven by a passion for Ethical Hacking and securing critical digital infrastructures.
+I am a **Final Year BS Cyber Security Student** at **Mehran University of Engineering and Technology (MUET)** with prior industry experience from completing a **Cyber Security Internship at the State Bank of Pakistan**, driven by a passion for securing critical digital infrastructures.
 
-- 🏦 **Current Role:** Cyber Security Intern at **State Bank of Pakistan (SBP)**
-- 🎓 **Education:** BS in Cyber Security — Mehran University of Engineering & Technology (MUET)
-- 🛡️ **Focus Areas:** Ethical Hacking, Web Application Security, Cloud Security & Penetration Testing
-- 📜 **Certifications:** Advanced Python (NAVTTC), Web Hacking, Cloud Computing (PITP MUET)
-- 🏆 **Competitions:** CTF Hackathons (Ignite, Cyber Nexus), CS50 Puzzle Challenge
-- 🎯 **Goal:** Building a career in offensive security and pursuing a Master's degree in Cybersecurity
+=> 🏦 **Experience:** Cyber Security Intern at **State Bank of Pakistan (SBP)**
+=> 🎓 **Education:** BS in Cyber Security — Mehran University of Engineering & Technology (MUET)
+=> 🛡️ **Interests & Focus Areas:** Ethical Hacking, Penetration Testing, Web Application Security & Cloud Security
+=> 📜 **Certifications:** Advanced Python (NAVTTC), Web Hacking, Cloud Computing (PITP MUET)
+=> 🏆 **Competitions:** CTF Hackathons (Ignite, Cyber Nexus), CS50 Puzzle Challenge
+=> 🎯 **Goal:** Building a career in cybersecurity and pursuing a Master's degree to contribute toward securing digital infrastructures
 
 
 ## 🌐 Socials:
